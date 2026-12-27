@@ -1,0 +1,6 @@
+{
+  "name": "SmartCare AI",
+  "description": "Hospital discovery, symptom guidance, doctor appointment booking, and real-time emergency ambulance dispatch platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
